@@ -1,12 +1,15 @@
 <div align="center">
 
+
+<img width="1344" height="756" alt="2" src="https://github.com/user-attachments/assets/4c804ab2-0b80-4805-afaf-9a63270f0c08" />
+
+
 # 🐺 The Wolf Among Us VR
 
 **Play the original The Wolf Among Us in VR, with real 3D and head tracking**
 
 `version 0.4.0-alpha` · `OpenXR` · `any headset` · `any store`
 
-<img src="docs/vr_panel.png" width="720" alt="The VR panel">
 
 </div>
 
@@ -85,27 +88,6 @@ You can change them in the panel, on the **Hotkeys** page.
 
 ---
 
-## 🛠️ Quick fixes
-
-| Problem | Try this |
-|---|---|
-| No picture in the headset | Start the VR software first. Make it the active OpenXR runtime |
-| Runs slowly | Lower **Resolution** on the Picture page, or use **Mono** |
-| A menu shows in 3D, or a scene shows flat | Report it with your log. The log lists the scene names |
-| Things pop in at the edge | Raise **Keep objects beyond the view** on the Picture page |
-| The mouse does nothing in the panel | Click the game's window once, so that it is in front |
-| The controller does nothing in the panel | Report it with your log. The `pad:` lines show what was found |
-| The HUD is too small in close-ups | Raise **Smallest HUD** on the HUD page |
-| First person: parts of Bigby get in the way | Raise **Eyes forward** on the Camera page |
-| First person: the view turns too much | Switch off **Turn with him**. **F9** lines you up again |
-| First person: turning feels bad | Set **Snap turn** to 30 or 45 on the Camera page |
-| The HUD is hard to focus on | Lower **HUD pop-out** on the HUD page |
-| A menu is too big or small | Change **Menu size** on the View page |
-| The world feels too big or small | Change **World size** on the View page |
-| Another mod already uses the same DLL name | Use another DLL from `mod-alternative`. Or rename the other mod's file, for example `d3d9.dll` to `d3d9_chain.dll`, and both run |
-
----
-
 ## 🐞 Report an issue
 
 1. Make the problem happen, then close the game.
@@ -114,8 +96,6 @@ You can change them in the panel, on the **Hotkeys** page.
 4. Add: your headset, your VR software, your graphics card, your store, and what you saw.
 
 📸 A screenshot helps (**DELETE** key, saved next to the game's program).
-
-If the `TWAUVR` folder is not there, look in `%LOCALAPPDATA%\TWAUVR`.
 
 ---
 
