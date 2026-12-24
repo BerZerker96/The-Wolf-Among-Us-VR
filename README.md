@@ -8,8 +8,7 @@
 
 **Play the original The Wolf Among Us in VR, with real 3D and head tracking**
 
-`version 0.4.0-alpha` · `OpenXR` · `any headset` · `any store`
-
+⚠️the original game version not the remaster⚠️
 
 </div>
 
@@ -104,7 +103,6 @@ You can change them in the panel, on the **Hotkeys** page.
 | Who | What |
 |---|---|
 | **mark-mon** | The VR framework: OpenXR host, VR panel, DLL loader |
-| **GOTGVR** | The mod this one is based on |
 | **Tsuda Kageyu** | MinHook |
 | **Omar Cornut** | Dear ImGui |
 | **Khronos Group** | OpenXR |
